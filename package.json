@@ -1,0 +1,26 @@
+{
+    "name": "setup-local-redis",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "nodemon index.js",
+        "workers": "nodemon workers.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "@bull-board/api": "^7.1.5",
+        "@bull-board/express": "^7.1.5",
+        "bullmq": "^5.77.6",
+        "express": "^5.2.1",
+        "ioredis": "^5.4.1",
+        "mongoose": "^8.2.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
